@@ -1,0 +1,11 @@
+{
+  "name": "real-estate-multi-platform-publisher",
+  "version": "2.0.12",
+  "private": true,
+  "type": "module",
+  "description": "Maintainable source for the Real Estate Multi-Platform Publisher Chrome extension.",
+  "scripts": {
+    "check": "node scripts/validate.mjs",
+    "test": "node --test tests/*.test.mjs"
+  }
+}
